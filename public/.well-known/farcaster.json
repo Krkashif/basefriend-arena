@@ -1,0 +1,15 @@
+{
+  "_note": "Put this at https://YOUR-DOMAIN/.well-known/farcaster.json . Generate accountAssociation at https://farcaster.xyz/~/developers/mini-apps/manifest (it signs your domain with your Farcaster account). Delete this _note line.",
+  "accountAssociation": { "header": "PASTE", "payload": "PASTE", "signature": "PASTE" },
+  "miniapp": {
+    "version": "1",
+    "name": "Tic-Tac-Cheers",
+    "homeUrl": "https://YOUR-DOMAIN/#games",
+    "iconUrl": "https://YOUR-DOMAIN/icon.png",
+    "splashImageUrl": "https://YOUR-DOMAIN/splash.png",
+    "splashBackgroundColor": "#070D2B",
+    "subtitle": "Beat the AI, win KEY",
+    "description": "Beat the AI at tic-tac-toe, win KEY, climb the daily leaderboard.",
+    "primaryCategory": "games"
+  }
+}
